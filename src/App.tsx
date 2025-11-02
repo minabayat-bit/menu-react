@@ -116,7 +116,7 @@ const App: React.FC = () => {
           <button
             key={index}
             onClick={() => filterItems(category)}
-            className="shadow-lg focus:bg-[#c59d5f] cursor-pointer duration-400 focus:text-white border-2 border-[#c59d5f]  hover:text-white hover:bg-[#c59d5f] text-[#c59d5f] px-4 py-2 rounded transition-all"
+            className=" shadow-xl/20 shadow-b-2 shadow-r-[3px]  focus:bg-[#c59d5f] cursor-pointer duration-400 focus:text-white border-2 border-[#c59d5f]  hover:text-white hover:bg-[#c59d5f] text-[#c59d5f] px-4 py-2 rounded-lg transition-all"
           >
             {category}
           </button>
@@ -131,7 +131,7 @@ const App: React.FC = () => {
             <div className="flex flex-col gap-" >
               <div className="flex justify-between mt-2">
               <h4 className="font-bold text-lg tracking-[3px]">{title}</h4>
-              <p className="text-yellow-600 font-semibold">${price}</p>
+              <p className="text-[#c59d5f] text-[17px] tracking-widest font-semibold">${price}</p>
               </div>
               <span className="font-light">.......................................................................................</span>
               <p className="text-gray-600 mt-4 ">{desc}</p>
